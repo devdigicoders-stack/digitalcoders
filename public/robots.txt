@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Dynamic XML Sitemap
+Sitemap: https://digitalcoders.in/sitemap.xml
