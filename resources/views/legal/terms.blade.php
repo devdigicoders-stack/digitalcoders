@@ -69,7 +69,7 @@
                 <div class="flex flex-wrap items-center gap-3 pt-2 text-xs font-bold text-slate-700">
                     <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white/90 border border-slate-200/90 shadow-xs">
                         <i class="bi bi-calendar-check text-[#1D63FE]"></i>
-                        Last Updated: September 17, 2026
+                        Last Updated: September 17, 2027
                     </span>
                     <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white/90 border border-slate-200/90 shadow-xs">
                         <i class="bi bi-globe text-emerald-600"></i>

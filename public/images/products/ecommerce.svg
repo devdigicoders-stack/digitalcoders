@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFEDD5"/>
+      <stop offset="100%" stop-color="#FFE4E6"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg3)"/>
+  <rect x="80" y="60" width="640" height="380" rx="20" fill="#FFFFFF" stroke="#FED7AA" stroke-width="2"/>
+  <rect x="80" y="60" width="640" height="44" rx="20" fill="#FFF7ED"/>
+  <rect x="108" y="124" width="280" height="140" rx="16" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1.5"/>
+  <text x="128" y="158" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#C2410C">Total Store Orders</text>
+  <text x="128" y="205" font-family="Arial, sans-serif" font-size="34" font-weight="bold" fill="#0F172A">12,840+</text>
+  <rect x="128" y="224" width="110" height="22" rx="11" fill="#10B981"/>
+  <text x="145" y="239" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#FFFFFF">+28% Growth</text>
+  <!-- Product Tiles -->
+  <rect x="410" y="124" width="132" height="140" rx="14" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="426" y="140" width="100" height="70" rx="10" fill="#FDBA74"/>
+  <rect x="426" y="222" width="80" height="10" rx="5" fill="#94A3B8"/>
+  <rect x="426" y="240" width="54" height="10" rx="5" fill="#F97316"/>
+  <rect x="558" y="124" width="132" height="140" rx="14" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="574" y="140" width="100" height="70" rx="10" fill="#FDA4AF"/>
+  <rect x="574" y="222" width="80" height="10" rx="5" fill="#94A3B8"/>
+  <rect x="574" y="240" width="54" height="10" rx="5" fill="#E11D48"/>
+  <!-- Bottom Vendor Bar -->
+  <rect x="108" y="286" width="582" height="130" rx="16" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="128" y="318" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#0F172A">Multi-Vendor Marketplace &amp; Payment Gateway</text>
+  <rect x="128" y="338" width="160" height="54" rx="10" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <rect x="308" y="338" width="160" height="54" rx="10" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <rect x="488" y="338" width="182" height="54" rx="10" fill="#F97316"/>
+  <text x="530" y="370" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF">Checkout →</text>
+</svg>

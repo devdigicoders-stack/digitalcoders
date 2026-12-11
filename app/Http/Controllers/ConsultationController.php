@@ -3,10 +3,10 @@
 namespace App\Http\Controllers;
 
 use App\Mail\ConsultationLeadMail;
+use App\Services\DigiCodersMailService;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Log;
-use Illuminate\Support\Facades\Mail;
 use Throwable;
 
 class ConsultationController extends Controller
@@ -14,7 +14,7 @@ class ConsultationController extends Controller
     /**
      * Handle incoming consultation / lead form submission and send email notification.
      */
-    public function submit(Request $request): JsonResponse
+    public function submit(Request $request, DigiCodersMailService $mailService): JsonResponse
     {
         $validated = $request->validate([
             'name' => 'required|string|max:255',
@@ -42,8 +42,8 @@ class ConsultationController extends Controller
         }
 
         try {
-            Mail::to($adminEmail)->send(new ConsultationLeadMail($name, $phone, $source));
-            Log::info("Consultation lead email sent successfully for {$name} (+91 {$phone}) to {$adminEmail}");
+            $mailService->sendMailable($adminEmail, new ConsultationLeadMail($name, $phone, $source), config('app.name'));
+            Log::info("Consultation lead email sent successfully via DigiCoders API for {$name} (+91 {$phone}) to {$adminEmail}");
 
             return response()->json([
                 'success' => true,

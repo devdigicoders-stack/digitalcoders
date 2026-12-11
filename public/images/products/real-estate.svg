@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="bg6" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D1FAE5"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg6)"/>
+  <rect x="80" y="60" width="640" height="380" rx="20" fill="#FFFFFF" stroke="#A7F3D0" stroke-width="2"/>
+  <rect x="80" y="60" width="640" height="44" rx="20" fill="#ECFDF5"/>
+  <!-- Property Card -->
+  <rect x="108" y="124" width="280" height="292" rx="16" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <rect x="124" y="140" width="248" height="140" rx="12" fill="#10B981" opacity="0.18"/>
+  <path d="M248 170 L198 210 H214 V255 H282 V210 H298 Z" fill="#059669"/>
+  <text x="124" y="310" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#0F172A">Luxury Villa &amp; Plots</text>
+  <text x="124" y="334" font-family="Arial, sans-serif" font-size="13" fill="#64748B">Verified Listings • Map Search</text>
+  <rect x="124" y="356" width="248" height="42" rx="10" fill="#059669"/>
+  <text x="196" y="382" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF">Book Site Visit</text>
+  <!-- Map & EMI -->
+  <rect x="408" y="124" width="284" height="140" rx="16" fill="#EFF6FF" stroke="#BFDBFE"/>
+  <text x="428" y="156" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1D4ED8">Interactive Map Search</text>
+  <circle cx="480" cy="210" r="14" fill="#0052FE"/>
+  <circle cx="560" cy="195" r="14" fill="#10B981"/>
+  <circle cx="620" cy="225" r="14" fill="#F97316"/>
+  <rect x="408" y="280" width="284" height="136" rx="16" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="428" y="312" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#0F172A">EMI &amp; Agent CRM</text>
+  <text x="428" y="352" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#059669">Instant Lead Routing</text>
+</svg>

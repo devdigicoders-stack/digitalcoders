@@ -259,7 +259,7 @@
                                     <i class="bi bi-trophy-fill text-white text-xs"></i>
                                 </div>
                                 <div>
-                                    <div class="text-xs sm:text-sm font-black text-slate-900 leading-none">99%</div>
+                                    <div class="text-xs sm:text-sm font-black text-slate-900 leading-none">100%</div>
                                     <div class="text-[9px] sm:text-[10px] font-bold text-slate-500">Success Ratio</div>
                                 </div>
                             </div>
@@ -386,6 +386,119 @@
 
                 </div>
 
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         SECTION 2.5: OUR PRODUCTS (Ready-to-Launch Solutions)
+         ========================================== -->
+    <section id="products" class="py-20 md:py-24 bg-slate-50 border-b border-slate-200 font-['Manrope']">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14 reveal-on-scroll">
+                <span class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-blue-50 border border-blue-100 text-xs font-extrabold tracking-wider text-[#0052FE] uppercase mb-3">
+                    <i class="bi bi-box-seam-fill"></i>
+                    Our Ready Products
+                </span>
+                <h2 class="text-3xl sm:text-4xl lg:text-[42px] font-black text-slate-900 tracking-tight leading-tight">
+                    Smart Software Products for <span class="text-[#0052FE]">Your Business</span>
+                </h2>
+                <p class="mt-3 text-sm sm:text-base text-slate-600 font-medium">
+                    Launch faster with our battle-tested, enterprise-ready software solutions — tailored to your exact workflow.
+                </p>
+            </div>
+
+            @php
+                $products = [
+                    [
+                        'title' => 'School & College ERP',
+                        'offer' => '20% OFF',
+                        'image' => asset('images/products/school-erp.svg'),
+                        'description' => 'Complete campus automation with online admissions, fee management, attendance, exams, and parent-teacher app.',
+                    ],
+                    [
+                        'title' => 'Hospital & Clinic Management',
+                        'offer' => '15% OFF',
+                        'image' => asset('images/products/hospital-hms.svg'),
+                        'description' => 'OPD/IPD billing, patient records, pharmacy stock, lab reports, and doctor appointment scheduling.',
+                    ],
+                    [
+                        'title' => 'Multi-Vendor E-Commerce',
+                        'offer' => '18% OFF',
+                        'image' => asset('images/products/ecommerce.svg'),
+                        'description' => 'High-conversion online store with vendor panel, payment gateway, order tracking, and mobile-ready checkout.',
+                    ],
+                    [
+                        'title' => 'Billing, GST & Inventory POS',
+                        'offer' => '10% OFF',
+                        'image' => asset('images/products/pos-billing.svg'),
+                        'description' => 'Fast GST invoicing, barcode scanning, stock alerts, supplier ledger, and real-time profit/loss reports.',
+                    ],
+                    [
+                        'title' => 'CRM & Lead Management',
+                        'offer' => '15% OFF',
+                        'image' => asset('images/products/crm-leads.svg'),
+                        'description' => 'Capture leads, automate follow-ups, track sales pipelines, and boost team productivity from one dashboard.',
+                    ],
+                    [
+                        'title' => 'Real Estate & Property Portal',
+                        'offer' => '12% OFF',
+                        'image' => asset('images/products/real-estate.svg'),
+                        'description' => 'Property listings, agent CRM, map search, EMI calculator, and instant buyer-seller enquiry routing.',
+                    ],
+                ];
+            @endphp
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7 reveal-on-scroll">
+                @foreach ($products as $product)
+                    <div class="group bg-white rounded-3xl border border-slate-200/90 overflow-hidden shadow-2xs hover:shadow-xl hover:border-[#0052FE]/30 transition-all duration-300 hover:-translate-y-1 flex flex-col justify-between">
+                        <div>
+                            <div class="relative aspect-[16/10] w-full bg-slate-100 overflow-hidden">
+                                <img
+                                    src="{{ $product['image'] }}"
+                                    alt="{{ $product['title'] }}"
+                                    loading="lazy"
+                                    class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                                >
+                                <span class="absolute top-3.5 right-3.5 px-3 py-1 rounded-full bg-gradient-to-r from-orange-500 to-rose-500 text-white text-[11px] font-extrabold tracking-wide shadow-md">
+                                    {{ $product['offer'] }}
+                                </span>
+                            </div>
+
+                            <div class="p-6 pb-4">
+                                <h3 class="text-lg font-extrabold text-slate-900 group-hover:text-[#0052FE] transition-colors">
+                                    {{ $product['title'] }}
+                                </h3>
+                                <p class="mt-2 text-xs sm:text-sm text-slate-600 leading-relaxed">
+                                    {{ $product['description'] }}
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="px-6 pb-6 pt-3 border-t border-slate-100">
+                            <div class="grid grid-cols-2 gap-2.5">
+                                <a href="tel:9198483820"
+                                    class="inline-flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-xl bg-[#0052FE] hover:bg-blue-700 text-white text-xs font-extrabold transition-colors shadow-xs">
+                                    <i class="bi bi-telephone-fill"></i>
+                                    <span>Call Now</span>
+                                </a>
+                                <a href="https://wa.me/919198483820?text={{ urlencode('Hi DigitalCoders, I am interested in ' . $product['title'] . ' (' . $product['offer'] . ').') }}"
+                                    target="_blank" rel="noopener noreferrer"
+                                    class="inline-flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-extrabold transition-colors shadow-xs">
+                                    <i class="bi bi-whatsapp"></i>
+                                    <span>WhatsApp</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                @endforeach
+            </div>
+
+            <div class="mt-10 flex justify-center">
+                <div class="inline-flex items-center gap-2.5 px-5 py-3 rounded-2xl bg-emerald-50 border border-emerald-200/90 text-xs sm:text-sm font-extrabold text-emerald-800 shadow-2xs">
+                    <i class="bi bi-patch-check-fill text-emerald-600 text-base"></i>
+                    <span>Note: All products are 100% Fully Customizable to match your business workflow.</span>
+                </div>
             </div>
         </div>
     </section>
@@ -695,162 +808,43 @@
                     </h2>
                 </div>
 
-                <button type="button" data-consultation-trigger="true" data-consultation-title="View all Projects"
-                    onclick="window.openConsultationModal('Portfolio Projects'); return false;"
-                    class="btn-open-consultation-modal inline-flex items-center gap-2 bg-[#0052FE] hover:bg-blue-700 text-white font-extrabold text-xs sm:text-sm py-3 px-6 rounded-full shadow-md shadow-blue-500/20 transition-all transform hover:-translate-y-0.5 self-start sm:self-auto cursor-pointer">
+                <a href="{{ route('projects.index') }}"
+                    class="inline-flex items-center gap-2 bg-[#0052FE] hover:bg-blue-700 text-white font-extrabold text-xs sm:text-sm py-3 px-6 rounded-full shadow-md shadow-blue-500/20 transition-all transform hover:-translate-y-0.5 self-start sm:self-auto">
                     <span>View all Projects</span>
                     <i class="bi bi-arrow-up-right text-white text-xs"></i>
-                </button>
+                </a>
             </div>
 
-            <!-- 6 Project Cards Grid (3 Cols x 2 Rows with Reduced Card Radius) -->
+            <!-- 6 Project Cards Grid (Dynamic from DigiCoders API) -->
             <div class="grid grid-cols-1 md:grid-cols-3 gap-8 sm:gap-9 reveal-on-scroll">
-
-                <!-- Project 1: Web Development -->
-                <div class="group flex flex-col justify-between">
-                    <div
-                        class="rounded-2xl overflow-hidden shadow-md border border-slate-200/60 bg-slate-100 aspect-[4/3] w-full">
-                        <img src="{{ asset('images/portfolio_project1.jpg') }}" alt="Professional Software Development"
-                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 rounded-2xl" />
-                    </div>
-                    <div class="mt-4 flex items-center justify-between gap-3 px-1">
-                        <div>
-                            <h3
-                                class="text-base font-extrabold text-slate-900 group-hover:text-[#0052FE] transition-colors leading-snug">
-                                Professional Software Development
-                            </h3>
-                            <p class="text-xs font-semibold text-slate-500 mt-0.5">Web Development</p>
+                @forelse ($projects ?? [] as $project)
+                    <div class="group flex flex-col justify-between">
+                        <div class="rounded-2xl overflow-hidden shadow-md border border-slate-200/60 bg-slate-50 aspect-[19/9] w-full">
+                            <img src="{{ $project['image_url'] ?? asset('images/portfolio_project1.jpg') }}"
+                                alt="{{ $project['title'] ?? 'Project' }}"
+                                loading="lazy"
+                                class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500 rounded-2xl" />
                         </div>
-                        <button type="button" data-consultation-trigger="true"
-                            data-consultation-title="Professional Software Development"
-                            onclick="window.openConsultationModal('Professional Software Development'); return false;"
-                            class="btn-open-consultation-modal w-9 h-9 rounded-full bg-[#0052FE] text-white flex items-center justify-center shadow-md group-hover:scale-110 group-hover:bg-slate-900 transition-all flex-shrink-0 cursor-pointer">
-                            <i class="bi bi-arrow-up-right text-xs"></i>
-                        </button>
-                    </div>
-                </div>
-
-                <!-- Project 2: Mobile App Development -->
-                <div class="group flex flex-col justify-between">
-                    <div
-                        class="rounded-2xl overflow-hidden shadow-md border border-slate-200/60 bg-slate-100 aspect-[4/3] w-full">
-                        <img src="{{ asset('images/portfolio_project2.jpg') }}" alt="Custom iOS & Android Apps"
-                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 rounded-2xl" />
-                    </div>
-                    <div class="mt-4 flex items-center justify-between gap-3 px-1">
-                        <div>
-                            <h3
-                                class="text-base font-extrabold text-slate-900 group-hover:text-[#0052FE] transition-colors leading-snug">
-                                Custom iOS & Android Apps
-                            </h3>
-                            <p class="text-xs font-semibold text-slate-500 mt-0.5">Mobile App Development</p>
+                        <div class="mt-4 flex items-center justify-between gap-3 px-1">
+                            <div>
+                                <h3 class="text-base font-extrabold text-slate-900 group-hover:text-[#0052FE] transition-colors leading-snug">
+                                    {{ $project['title'] ?? 'Project' }}
+                                </h3>
+                                <p class="text-xs font-semibold text-slate-500 mt-0.5">{{ $project['type'] ?? 'Software Development' }}</p>
+                            </div>
+                            <button type="button" data-consultation-trigger="true"
+                                data-consultation-title="{{ $project['title'] ?? 'Project Enquiry' }}"
+                                onclick="window.openConsultationModal('{{ addslashes($project['title'] ?? 'Project Enquiry') }}'); return false;"
+                                class="btn-open-consultation-modal w-9 h-9 rounded-full bg-[#0052FE] text-white flex items-center justify-center shadow-md group-hover:scale-110 group-hover:bg-slate-900 transition-all flex-shrink-0 cursor-pointer">
+                                <i class="bi bi-arrow-up-right text-xs"></i>
+                            </button>
                         </div>
-                        <button type="button" data-consultation-trigger="true"
-                            data-consultation-title="Custom iOS & Android Apps"
-                            onclick="window.openConsultationModal('Custom iOS & Android Apps'); return false;"
-                            class="btn-open-consultation-modal w-9 h-9 rounded-full bg-[#0052FE] text-white flex items-center justify-center shadow-md group-hover:scale-110 group-hover:bg-slate-900 transition-all flex-shrink-0 cursor-pointer">
-                            <i class="bi bi-arrow-up-right text-xs"></i>
-                        </button>
                     </div>
-                </div>
-
-                <!-- Project 3: Cloud Services -->
-                <div class="group flex flex-col justify-between">
-                    <div
-                        class="rounded-2xl overflow-hidden shadow-md border border-slate-200/60 bg-slate-100 aspect-[4/3] w-full">
-                        <img src="{{ asset('images/portfolio_project3.jpg') }}" alt="Serverless Application Development"
-                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 rounded-2xl" />
+                @empty
+                    <div class="col-span-full text-center py-10 text-slate-500 font-semibold">
+                        Projects are currently loading. Please check back shortly.
                     </div>
-                    <div class="mt-4 flex items-center justify-between gap-3 px-1">
-                        <div>
-                            <h3
-                                class="text-base font-extrabold text-slate-900 group-hover:text-[#0052FE] transition-colors leading-snug">
-                                Serverless Application Development
-                            </h3>
-                            <p class="text-xs font-semibold text-slate-500 mt-0.5">Cloud Services</p>
-                        </div>
-                        <button type="button" data-consultation-trigger="true"
-                            data-consultation-title="Serverless Application Development"
-                            onclick="window.openConsultationModal('Serverless Application Development'); return false;"
-                            class="btn-open-consultation-modal w-9 h-9 rounded-full bg-[#0052FE] text-white flex items-center justify-center shadow-md group-hover:scale-110 group-hover:bg-slate-900 transition-all flex-shrink-0 cursor-pointer">
-                            <i class="bi bi-arrow-up-right text-xs"></i>
-                        </button>
-                    </div>
-                </div>
-
-                <!-- Project 4: Data Analytics (Unique Coral Camera 3D Image) -->
-                <div class="group flex flex-col justify-between">
-                    <div
-                        class="rounded-2xl overflow-hidden shadow-md border border-slate-200/60 bg-slate-100 aspect-[4/3] w-full">
-                        <img src="{{ asset('images/portfolio_project4.jpg') }}" alt="Real-Time Data Insights Solutions"
-                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 rounded-2xl" />
-                    </div>
-                    <div class="mt-4 flex items-center justify-between gap-3 px-1">
-                        <div>
-                            <h3
-                                class="text-base font-extrabold text-slate-900 group-hover:text-[#0052FE] transition-colors leading-snug">
-                                Real-Time Data Insights Solutions
-                            </h3>
-                            <p class="text-xs font-semibold text-slate-500 mt-0.5">Data Analytics</p>
-                        </div>
-                        <button type="button" data-consultation-trigger="true"
-                            data-consultation-title="Real-Time Data Insights Solutions"
-                            onclick="window.openConsultationModal('Real-Time Data Insights Solutions'); return false;"
-                            class="btn-open-consultation-modal w-9 h-9 rounded-full bg-[#0052FE] text-white flex items-center justify-center shadow-md group-hover:scale-110 group-hover:bg-slate-900 transition-all flex-shrink-0 cursor-pointer">
-                            <i class="bi bi-arrow-up-right text-xs"></i>
-                        </button>
-                    </div>
-                </div>
-
-                <!-- Project 5: Cybersecurity (Unique Skull in Bucket Hat 3D Image) -->
-                <div class="group flex flex-col justify-between">
-                    <div
-                        class="rounded-2xl overflow-hidden shadow-md border border-slate-200/60 bg-slate-100 aspect-[4/3] w-full">
-                        <img src="{{ asset('images/portfolio_project5.jpg') }}"
-                            alt="End-to-End Data Encryption Solutions"
-                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 rounded-2xl" />
-                    </div>
-                    <div class="mt-4 flex items-center justify-between gap-3 px-1">
-                        <div>
-                            <h3
-                                class="text-base font-extrabold text-slate-900 group-hover:text-[#0052FE] transition-colors leading-snug">
-                                End-to-End Data Encryption Solutions
-                            </h3>
-                            <p class="text-xs font-semibold text-slate-500 mt-0.5">Cybersecurity</p>
-                        </div>
-                        <button type="button" data-consultation-trigger="true"
-                            data-consultation-title="End-to-End Data Encryption Solutions"
-                            onclick="window.openConsultationModal('End-to-End Data Encryption Solutions'); return false;"
-                            class="btn-open-consultation-modal w-9 h-9 rounded-full bg-[#0052FE] text-white flex items-center justify-center shadow-md group-hover:scale-110 group-hover:bg-slate-900 transition-all flex-shrink-0 cursor-pointer">
-                            <i class="bi bi-arrow-up-right text-xs"></i>
-                        </button>
-                    </div>
-                </div>
-
-                <!-- Project 6: UI/UX Design (Unique Coral Network Nodes 3D Image) -->
-                <div class="group flex flex-col justify-between">
-                    <div
-                        class="rounded-2xl overflow-hidden shadow-md border border-slate-200/60 bg-slate-100 aspect-[4/3] w-full">
-                        <img src="{{ asset('images/portfolio_project6.jpg') }}" alt="Conversion-Driven Website Designs"
-                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 rounded-2xl" />
-                    </div>
-                    <div class="mt-4 flex items-center justify-between gap-3 px-1">
-                        <div>
-                            <h3
-                                class="text-base font-extrabold text-slate-900 group-hover:text-[#0052FE] transition-colors leading-snug">
-                                Conversion-Driven Website Designs
-                            </h3>
-                            <p class="text-xs font-semibold text-slate-500 mt-0.5">UI/UX Design</p>
-                        </div>
-                        <button type="button" data-consultation-trigger="true"
-                            data-consultation-title="Conversion-Driven Website Designs"
-                            onclick="window.openConsultationModal('Conversion-Driven Website Designs'); return false;"
-                            class="btn-open-consultation-modal w-9 h-9 rounded-full bg-[#0052FE] text-white flex items-center justify-center shadow-md group-hover:scale-110 group-hover:bg-slate-900 transition-all flex-shrink-0 cursor-pointer">
-                            <i class="bi bi-arrow-up-right text-xs"></i>
-                        </button>
-                    </div>
-                </div>
-
+                @endforelse
             </div>
         </div>
     </section>
@@ -1055,6 +1049,7 @@
 
 
 
+    {{--
     <!-- ==========================================
          SECTION 8: PRICING PLAN / "Smart Pricing for Smart Businesses"
          ========================================== -->
@@ -1547,6 +1542,8 @@
         document.addEventListener('DOMContentLoaded', updatePricingCarousel);
     </script>
 
+    --}}
+
     <!-- ==========================================
          SECTION 7: ACHIEVEMENTS / "Built with a Proven Success" (With Scroll Counter Animation)
          ========================================== -->
@@ -1577,7 +1574,7 @@
                         <i class="bi bi-rocket-takeoff-fill text-white"></i>
                     </div>
                     <div class="text-4xl font-black text-[#0052FE] tracking-tight">
-                        <span class="counter-number" data-target="500" data-suffix="+">1+</span>
+                        <span class="counter-number" data-target="1300" data-suffix="+">1+</span>
                     </div>
                     <div class="text-xs font-extrabold text-slate-600 uppercase tracking-wider">Completed Projects</div>
                 </div>
@@ -1590,7 +1587,7 @@
                         <i class="bi bi-star-fill text-white"></i>
                     </div>
                     <div class="text-4xl font-black text-amber-600 tracking-tight">
-                        <span class="counter-number" data-target="98" data-suffix="%">1%</span>
+                        <span class="counter-number" data-target="100" data-suffix="%">1%</span>
                     </div>
                     <div class="text-xs font-extrabold text-slate-600 uppercase tracking-wider">Satisfied Clients</div>
                 </div>
@@ -1603,9 +1600,9 @@
                         <i class="bi bi-trophy-fill text-white"></i>
                     </div>
                     <div class="text-4xl font-black text-purple-600 tracking-tight">
-                        <span class="counter-number" data-target="10" data-suffix="+">1+</span>
+                        <span class="counter-number" data-target="11" data-suffix="+">1+</span>
                     </div>
-                    <div class="text-xs font-extrabold text-slate-600 uppercase tracking-wider">Years Experience</div>
+                    <div class="text-xs font-extrabold text-slate-600 uppercase tracking-wider">Team Experience</div>
                 </div>
 
                 <!-- Card 4: Awards Winning -->
@@ -1616,12 +1613,52 @@
                         <i class="bi bi-award-fill text-white"></i>
                     </div>
                     <div class="text-4xl font-black text-emerald-600 tracking-tight">
-                        <span class="counter-number" data-target="25" data-suffix="+">1+</span>
+                        <span class="counter-number" data-target="8" data-suffix="+">1+</span>
                     </div>
-                    <div class="text-xs font-extrabold text-slate-600 uppercase tracking-wider">Awards Winning</div>
+                    <div class="text-xs font-extrabold text-slate-600 uppercase tracking-wider">Years Company Experience</div>
                 </div>
 
             </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         SECTION 9: OUR TRUSTED CLIENTS
+         ========================================== -->
+    <section id="clients" class="py-16 md:py-24 bg-slate-50 border-b border-slate-200 font-['Manrope']">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col sm:flex-row items-center justify-between gap-4 mb-10 reveal-on-scroll">
+                <div class="space-y-2 text-center sm:text-left">
+                    <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-blue-50 border border-blue-100 text-[11px] font-extrabold tracking-wider text-[#1D63FE] uppercase">
+                        <i class="bi bi-building-check"></i>
+                        Our Trusted Clients
+                    </span>
+                    <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-slate-900 tracking-tight">
+                        Trusted by Leading Businesses
+                    </h2>
+                </div>
+                <a href="{{ route('clients.index') }}"
+                    class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#1D63FE] hover:bg-blue-700 text-white text-xs sm:text-sm font-bold shadow-sm transition-all hover:-translate-y-0.5">
+                    <span>View All Clients</span>
+                    <span>↗</span>
+                </a>
+            </div>
+
+            @if (! empty($clients))
+                <div class="grid grid-cols-3 lg:grid-cols-8 gap-3 sm:gap-4">
+                    @foreach ($clients as $client)
+                        <div class="group bg-white rounded-2xl border border-slate-200/80 p-3 h-20 sm:h-24 overflow-hidden flex items-center justify-center shadow-2xs hover:shadow-md hover:border-[#1D63FE]/30 transition-all duration-300 hover:-translate-y-1">
+                            <img
+                                src="{{ $client['image_url'] ?? '' }}"
+                                alt="{{ $client['title'] ?? 'Client Logo' }}"
+                                title="{{ $client['title'] ?? 'Client' }}"
+                                loading="lazy"
+                                class="max-h-full max-w-full object-contain transition-transform duration-300 group-hover:scale-105"
+                            >
+                        </div>
+                    @endforeach
+                </div>
+            @endif
         </div>
     </section>
 

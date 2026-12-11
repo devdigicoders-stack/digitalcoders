@@ -1,7 +1,7 @@
 <x-layouts.app 
     title="Latest Tech & Software Development Blogs | DigitalCoders Insights"
     description="Explore expert articles, technical guides, and tutorials on Laravel, mobile app architecture, CRM/ERP solutions, web development, and summer training by DigitalCoders experts."
-    keywords="software development blog, laravel tutorials 2026, mobile app architecture blog, crm erp software guide, web development insights, summer training lucknow blog, digitalcoders insights"
+    keywords="software development blog, laravel tutorials 2027, mobile app architecture blog, crm erp software guide, web development insights, summer training lucknow blog, digitalcoders insights"
     canonical="{{ route('blogs.index') }}"
     ogType="website"
     :ogImage="asset('images/logo.png')"

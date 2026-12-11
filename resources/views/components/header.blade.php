@@ -25,7 +25,7 @@
                 class="px-3.5 py-1.5 rounded-full text-xs font-bold text-slate-700 hover:text-[#1D63FE] hover:bg-slate-100/70 transition-all">
                 Services
             </a>
-            <a href="#portfolio"
+            <a href="{{ route('projects.index') }}"
                 class="px-3.5 py-1.5 rounded-full text-xs font-bold text-slate-700 hover:text-[#1D63FE] hover:bg-slate-100/70 transition-all">
                 Portfolio
             </a>
@@ -41,6 +41,11 @@
 
         <!-- Desktop Right CTA Pill Button (Exact Gradient Border Match) -->
         <div class="hidden lg:flex items-center gap-4">
+            <a href="tel:9198483820"
+                class="inline-flex items-center gap-1.5 text-xs font-bold text-slate-700 hover:text-[#1D63FE] transition-colors">
+                <i class="bi bi-telephone-fill text-[#1D63FE]"></i>
+                <span>9198483820</span>
+            </a>
             <button type="button" data-consultation-trigger="true" data-consultation-title="Free Consultation" onclick="window.openConsultationModal('Free Consultation'); return false;"
                 class="btn-open-consultation-modal relative inline-flex items-center gap-1.5 py-2.5 px-6 rounded-full text-slate-900 font-extrabold text-xs transition-all transform hover:-translate-y-0.5 bg-white shadow-2xs group border border-transparent [background:linear-gradient(white,white)_padding-box,linear-gradient(to_right,#f97316,#10b981,#2563eb)_border-box] cursor-pointer">
                 <span>Free Consultation</span>
@@ -69,13 +74,18 @@
             class="block px-4 py-2 rounded-full text-sm font-bold text-slate-700 hover:text-slate-900 hover:bg-slate-50">About</a>
         <a href="#services"
             class="block px-4 py-2 rounded-full text-sm font-bold text-slate-700 hover:text-slate-900 hover:bg-slate-50">Services</a>
-        <a href="#portfolio"
+        <a href="{{ route('projects.index') }}"
             class="block px-4 py-2 rounded-full text-sm font-bold text-slate-700 hover:text-slate-900 hover:bg-slate-50">Portfolio</a>
         <a href="{{ route('blogs.index') }}"
             class="block px-4 py-2 rounded-full text-sm font-bold text-slate-700 hover:text-slate-900 hover:bg-slate-50">Blog</a>
         <a href="#contact"
             class="block px-4 py-2 rounded-full text-sm font-bold text-slate-700 hover:text-slate-900 hover:bg-slate-50">Contact</a>
-        <div class="pt-2 px-2">
+        <div class="pt-2 px-2 space-y-2">
+            <a href="tel:9198483820"
+                class="flex items-center justify-center gap-2 w-full py-2.5 text-sm font-bold text-slate-700 hover:text-[#1D63FE] bg-slate-50 rounded-full transition-colors">
+                <i class="bi bi-telephone-fill text-[#1D63FE]"></i>
+                <span>9198483820</span>
+            </a>
             <button type="button" data-consultation-trigger="true" data-consultation-title="Free Consultation" onclick="window.openConsultationModal('Free Consultation'); return false;"
                 class="btn-open-consultation-modal relative w-full text-center justify-center py-2.5 text-sm rounded-full font-bold block shadow-2xs border border-transparent [background:linear-gradient(white,white)_padding-box,linear-gradient(to_right,#f97316,#10b981,#2563eb)_border-box] cursor-pointer">
                 Free Consultation ↗

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="bg5" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EDE9FE"/>
+      <stop offset="100%" stop-color="#E0E7FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg5)"/>
+  <rect x="80" y="60" width="640" height="380" rx="20" fill="#FFFFFF" stroke="#DDD6FE" stroke-width="2"/>
+  <rect x="80" y="60" width="640" height="44" rx="20" fill="#F5F3FF"/>
+  <!-- 3 Kanban Columns -->
+  <rect x="108" y="124" width="182" height="292" rx="14" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="124" y="152" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#6D28D9">New Leads (42)</text>
+  <rect x="122" y="170" width="154" height="64" rx="10" fill="#FFFFFF" stroke="#DDD6FE"/>
+  <rect x="122" y="248" width="154" height="64" rx="10" fill="#FFFFFF" stroke="#DDD6FE"/>
+  <rect x="122" y="326" width="154" height="64" rx="10" fill="#FFFFFF" stroke="#DDD6FE"/>
+
+  <rect x="309" y="124" width="182" height="292" rx="14" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="325" y="152" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#0284C7">Follow-Up (28)</text>
+  <rect x="323" y="170" width="154" height="64" rx="10" fill="#FFFFFF" stroke="#BAE6FD"/>
+  <rect x="323" y="248" width="154" height="64" rx="10" fill="#FFFFFF" stroke="#BAE6FD"/>
+
+  <rect x="510" y="124" width="182" height="292" rx="14" fill="#ECFDF5" stroke="#A7F3D0"/>
+  <text x="526" y="152" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#047857">Converted (19)</text>
+  <rect x="524" y="170" width="154" height="64" rx="10" fill="#FFFFFF" stroke="#6EE7B7"/>
+  <rect x="524" y="248" width="154" height="64" rx="10" fill="#FFFFFF" stroke="#6EE7B7"/>
+</svg>

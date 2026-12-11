@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#CCFBF1"/>
+      <stop offset="100%" stop-color="#D1FAE5"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg2)"/>
+  <circle cx="700" cy="420" r="130" fill="#5EEAD4" opacity="0.25"/>
+  <rect x="80" y="60" width="640" height="380" rx="20" fill="#FFFFFF" stroke="#99F6E4" stroke-width="2"/>
+  <rect x="80" y="60" width="640" height="44" rx="20" fill="#F0FDFA"/>
+  <!-- Medical Cross Icon -->
+  <rect x="108" y="124" width="56" height="56" rx="14" fill="#0D9488"/>
+  <rect x="131" y="136" width="10" height="32" rx="3" fill="#FFFFFF"/>
+  <rect x="120" y="147" width="32" height="10" rx="3" fill="#FFFFFF"/>
+  <text x="180" y="148" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#0F172A">Hospital &amp; Clinic HMS</text>
+  <text x="180" y="170" font-family="Arial, sans-serif" font-size="13" fill="#64748B">OPD / IPD • Pharmacy • Lab Reports</text>
+  <!-- Cards -->
+  <rect x="108" y="204" width="185" height="96" rx="14" fill="#F0FDFA" stroke="#99F6E4" stroke-width="1.5"/>
+  <text x="126" y="236" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F766E">Today Appointments</text>
+  <text x="126" y="274" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#0F172A">148</text>
+  <rect x="308" y="204" width="185" height="96" rx="14" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.5"/>
+  <text x="326" y="236" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#047857">Active Doctors</text>
+  <text x="326" y="274" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#0F172A">32</text>
+  <rect x="508" y="204" width="185" height="96" rx="14" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.5"/>
+  <text x="526" y="236" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1D4ED8">Bed Occupancy</text>
+  <text x="526" y="274" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#0F172A">84%</text>
+  <!-- Heartbeat / Pulse Line -->
+  <rect x="108" y="320" width="585" height="96" rx="14" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.5"/>
+  <path d="M130 370 H230 L255 340 L280 398 L305 352 L325 370 H450 L475 342 L500 395 L525 355 L545 370 H670" stroke="#0D9488" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>
